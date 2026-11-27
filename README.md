@@ -1,5 +1,7 @@
 # No Hero Needed — «Герой не требуется»
 
+[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+
 Долговременная песочница на Godot 4.7 с 3D-миром и пиксельными персонажами: живой мир, в котором можно поселиться, строить, торговать, исследовать — или просто жить.
 
 - Дизайн: [docs/design/](docs/design/README.md) — GDD, архитектурные ориентиры, открытые вопросы.
@@ -123,4 +125,4 @@ tools/package.sh 0.2.0
 
 Если проект оказался полезен, вы можете добровольно поддержать его развитие. / If this project is useful to you, you can voluntarily support its development.
 
-[![Угостить разработчика кофе / Buy me a coffee](https://img.shields.io/badge/Support-Buy%20me%20a%20coffee-7055a5?style=flat-square&logo=buymeacoffee&logoColor=white)](https://mirv.top/support/)
+[Страница поддержки / Support page](https://mirv.top/support/)
